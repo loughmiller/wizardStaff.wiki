@@ -8,9 +8,9 @@ Specs:
 |||
 |---|---|
 | LEDs | 360 |
+| Batteries | 4 x 18650 |
 | Battery Life | 12 hours |
 | Weight | 12 lbs |
-| Batteries | 4 x 18650 |
 
 
 ## Mark 2
