@@ -10,6 +10,7 @@ Specs:
 | LEDs | 360 |
 | Battery Life | 12 hours |
 | Weight | 12 lbs |
+| Batteries | 4 x 18650 |
 
 
 ## Mark 2
@@ -19,9 +20,25 @@ Specs:
 |||
 |---|---|
 | LEDs | 1312 |
+| Batteries | 4 x 18650 |
 | Battery Life | 3.5 hours |
-| Weight | < 4 lbs |
+| Weight | ~3 lbs |
 | fps | 17 |
 
 ### 2019
-2019 was all about software improvements.  Having more time to grok the FFT instructions and get a better fundamental understanding of how notes relate to frequencies (it's exponential, not linear), I was able to improve the sound reactivity to make it more "in sync" with the music.  During the 2019 improvements, I realized the staff was only running about 17 frames/sec.  This really inhibited the visualizations, and for 2020 I set out to make performance improvements.
+2019 was all about software improvements.  Having more time to grok the FFT instructions and get a better fundamental understanding of how notes relate to frequencies (it's exponential, not linear), I was able to improve the sound reactivity to make it more "in sync" with the music.  During the 2019 improvements, I realized the staff was only running about 17 frames/sec.  This really inhibited the visualizations, so for 2020 I set out to make performance improvements.
+
+## Mark 3
+### 2020
+I initially set out to just speed up the staff.  However, I ran across some denser LEDs, and I bought a 3D printer in early 2020, so I wanted to make parts for the staff to reduce the "jank factor" a bit.  The battery pack and electronics package were both very hacky solutions in the Mark 2 staff.  This led to the decision to rebuild from scratch yet again.
+
+Target specs for the Mark 3:
+|||
+|---|---|
+| LEDs | 2000 |
+| Batteries | 9 x 18650 |
+| Battery Life | 6 hours |
+| Weight | ~4 lbs |
+| fps | 120 |
+
+Additional lights and additional runtime targets require adding more batteries.
