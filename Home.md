@@ -9,7 +9,7 @@ Specs:
 |---|---|
 | LEDs | 360 |
 | Battery Life | 12 hours |
-| Weight | 12lbs |
+| Weight | 12 lbs |
 
 
 ## Mark 2
