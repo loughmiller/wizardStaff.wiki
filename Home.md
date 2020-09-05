@@ -1,4 +1,4 @@
-The **Wizard Staff** is an art project I built for burning man.  My playa name is Wizard, and every wizard needs a staff, so naturally I was required to build one. 
+The **Wizard Staff** is an LED art project I built for burning man.  My playa name is Wizard, and every wizard needs a staff, so naturally I was required to build one.
 
 ## Mark 1
 ### 2017
