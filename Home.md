@@ -30,7 +30,7 @@ Specs:
 
 ## Mark III
 ### 2020
-I initially set out to speed up the staff and increase the runtime.  However, I ran across some denser LEDs, and I bought a 3D printer in early 2020, so I wanted to make parts for the staff to reduce the "jank factor" a bit.  The battery pack and electronics package were both very hacky solutions in the Mark II staff.  This led to the decision to rebuild from scratch yet again.
+I initially set out to speed up the staff and increase the runtime.  However, I ran across some denser LEDs, and I bought a 3D printer in early 2020, so I wanted to print some parts for the staff to reduce the "jank factor" a bit.  The battery pack and electronics package were both very hacky solutions in the Mark II staff.  This led to the decision to rebuild from scratch yet again.
 
 Target specs for the Mark 3:
 |||
