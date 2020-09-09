@@ -4,4 +4,6 @@ First strip attached and doing the blinky thing:
 
 9 of 10 strips attached:
 
-The 10th strip was jacked up.  It wasn't soldered together consistently with the others from the factory.  In addition, I made a mistake prepping it.  It was 01:40, so I decided to call it a night.
+The 10th strip was jacked up.  It wasn't soldered together consistently with the others from the factory.  In addition, I made a mistake prepping it.  It was 01:40, so I decided to call it a night, but look at the density of the new Mark III vs the Mark II:
+
+![Oooh that density . . .](https://raw.githubusercontent.com/loughmiller/wizardStaff/master/media/2020-09-07-density.jpg)
