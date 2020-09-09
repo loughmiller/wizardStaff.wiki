@@ -1,0 +1,7 @@
+I had several false starts trying sanely attach the LEDs strips to the aluminum tube.  Mostly around wiring things up.  Apparently flux helps with soldering quite a bit.  Who knew?  A few pics from this evening's work:
+
+First strip attached and doing the blinky thing:
+
+9 of 10 strips attached:
+
+The 10th strip was jacked up.  It wasn't soldered together consistently with the others from the factory.  In addition, I made a mistake prepping it.  It was 01:40, so I decided to call it a night.
