@@ -1,4 +1,4 @@
-The **Wizard Staff** is an LED art project I built for burning man.  My playa name is Wizard, and every wizard needs a staff, so naturally I was required to build one.
+The **Wizard Staff** is an LED art project I built for burning man.  My playa name is Wizard, and every wizard needs a staff, so naturally I was required to build one.  I'm using the wiki as a wiki/blog.  Blog entries are linked in the sidebar over there -->
 
 ## Mark I
 ### 2017
