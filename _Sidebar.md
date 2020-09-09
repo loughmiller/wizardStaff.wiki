@@ -1,2 +1,2 @@
 ### 2020
-September 7
+[September 7](https://github.com/loughmiller/wizardStaff/wiki/September-7th,-2020)
