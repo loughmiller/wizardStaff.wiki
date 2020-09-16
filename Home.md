@@ -1,5 +1,7 @@
 The **Wizard Staff** is an LED art project I built for burning man.  My playa name is Wizard, and every wizard needs a staff, so naturally I was required to build one.  I'm using the wiki as a wiki/blog.  Blog entries are linked in the sidebar over there -->
 
+#Timeline / Overview
+
 ## Mark I
 ### 2017
 I built the first Wizard Staff for the 2017 burn.  It broke less than 24 after I arrived, but was able to repair it to last through the week.  It came in at a solid 12lbs, and while it was cool, I was tired of carrying it around by the end.
