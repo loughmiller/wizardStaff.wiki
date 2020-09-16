@@ -1,6 +1,7 @@
 The **Wizard Staff** is an LED art project I built for burning man.  My playa name is Wizard, and every wizard needs a staff, so naturally I was required to build one.  I'm using the wiki as a wiki/blog.  Blog entries are linked in the sidebar over there -->
 
-#Timeline / Overview
+# Timeline / Overview
+The staff is mostly just a stick with LEDs, but it has a couple of extra features.  So far, every staff has supported both sound reactivity to go with the music and "color stealing."   Color stealing uses an RGB sensor chip to read the color of whatever it's touching, relay that color to the staff, and then the staff turns that color.  It's a fun trick.
 
 ## Mark I
 ### 2017
