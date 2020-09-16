@@ -19,11 +19,7 @@ Specs:
 ## Mark II
 ### 2018
 
-<iframe width="560" height="315"
-src="https://youtu.be/S0FuzwLwwU0" 
-frameborder="0" 
-allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" 
-allowfullscreen></iframe>
+[![Mark II - 2018 Burning Man Demo](https://img.youtube.com/vi/S0FuzwLwwU0/0.jpg)](https://youtu.be/S0FuzwLwwU0)
 
 2018 came and I rebuilt the staff from the ground up.  I moved away from wood and PVC to an aluminum tube.  Software and hardware were upgraded.  I built a Lithium Ion battery back from scratch to power it.  This was a hugely improved staff.
 
