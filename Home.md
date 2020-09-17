@@ -50,4 +50,5 @@ Target specs for the Mark 3:
 Additional lights and additional runtime targets require adding more batteries.
 
 Latest video:
+
 [![Mark III - LEDs Attached!](https://img.youtube.com/vi/mCLYP1BWumM/0.jpg)](https://www.youtube.com/watch?v=mCLYP1BWumM)
