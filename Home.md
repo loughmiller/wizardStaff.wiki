@@ -29,7 +29,7 @@ Specs:
 
 [![Mark II - 2018 Burning Man Demo](https://img.youtube.com/vi/S0FuzwLwwU0/0.jpg)](https://youtu.be/S0FuzwLwwU0)
 
-2018 came and I rebuilt the staff from the ground up.  I moved away from wood and PVC to an aluminum tube.  Software and hardware were upgraded.  I built a Lithium Ion battery back from scratch to power it.  This was a hugely improved staff.
+2018 came and I rebuilt the staff from the ground up.  Structurally, I moved away from wood and PVC to an aluminum tube.  Software and hardware were upgraded.  I built a Lithium Ion battery back from scratch to power it.  My primary goal was reduced weight, but I also was able to make it more durable and more than triple the LEDs.  This was a hugely improved staff.
 
 |||
 |---|---|
@@ -40,11 +40,11 @@ Specs:
 | fps | 17 |
 
 ### 2019
-2019 was all about software improvements.  Having more time to grok the FFT instructions and get a better fundamental understanding of how notes relate to frequencies (it's exponential, not linear), I was able to improve the sound reactivity to make it more "in sync" with the music.  During the 2019 improvements, I realized the staff was only running about 17 frames/sec.  This really inhibited the visualizations, so for 2020 I set out to make performance improvements.
+2019 was all about software improvements.  Having more time to grok the FFT instructions and get a better fundamental understanding of how notes relate to frequencies (it's exponential, not linear), I was able to improve the sound reactivity to make it more "in sync" with the music.  During the 2019 improvements, I realized the staff was only running about 17 frames/sec.  This really inhibited the visualizations, so for 2020 my goal was speed.
 
 ## Mark III
 ### 2020
-I initially set out to speed up the staff and increase the runtime.  However, I ran across some denser LEDs, and I bought a 3D printer in early 2020, so I wanted to print some parts for the staff to reduce the "jank factor" a bit.  The battery pack and electronics package were both very hacky solutions in the Mark II staff.  This led to the decision to rebuild from scratch yet again.
+I initially set out to improve the frame rate performance of the staff and increase battery life.  However, I ran across some denser LEDs, and I bought a 3D printer in early 2020, so I wanted to print some parts for the staff to reduce the "jank factor" a bit.  The battery pack and electronics package were both very hacky solutions in the Mark II staff.  This led to the decision to rebuild from scratch yet again.
 
 Target specs for the Mark 3:
 |||
@@ -55,7 +55,7 @@ Target specs for the Mark 3:
 | Weight | ~4 lbs |
 | fps | 120 |
 
-Additional lights and additional runtime targets require adding more batteries.
+Additional lights and additional runtime targets require adding more batteries, so I've added a bit of weight.  I'm currently mid-rebuild and am trying to update with blog entries on the right hand side above.
 
 Latest video:
 
