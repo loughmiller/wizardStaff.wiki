@@ -11,7 +11,7 @@ I built the first Wizard Staff for the 2017 burn.  This is me making final tweak
 
 It broke less than 24 after I arrived, but was able to repair it to last through the week.  
 
-![Mark I Broken](https://github.com/loughmiller/wizardStaff/blob/master/media/2017-08-26-mark-I-broken.jpg?raw=true)
+![Mark I Broken](https://github.com/loughmiller/wizardStaff/blob/master/media/2017-08-27-mark-I-broken.jpg?raw=true)
 
 It came in at a solid 12lbs, and while it was cool, I was tired of carrying it around by the end.
 
